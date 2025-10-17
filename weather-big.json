@@ -1,0 +1,3604 @@
+{
+  "locations": [
+    {
+      "city": "Cairo",
+      "country": "DummyLand",
+      "lat": -36.5133,
+      "lon": 146.7652,
+      "current": {
+        "temperature": 23,
+        "feels_like": 20,
+        "humidity": 54,
+        "wind_speed": 22,
+        "condition": "Sunny",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 35,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 16,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 30,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 19,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 36,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 22,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 31,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 34,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 17,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 1,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 25,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 17,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 26,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 15,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 10,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 38,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 38,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 34,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 6,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 6,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 24,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 5,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 34,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 15,
+          "condition": "Thunderstorm"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 16,
+          "max_temp": 26,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 1,
+          "max_temp": 13,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 5,
+          "max_temp": 9,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 15,
+          "max_temp": 23,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 1,
+          "max_temp": 20,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 1,
+          "max_temp": 26,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 13,
+          "max_temp": 3,
+          "condition": "Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "city": "London",
+      "country": "DummyLand",
+      "lat": 12.3233,
+      "lon": -143.3719,
+      "current": {
+        "temperature": 19,
+        "feels_like": 16,
+        "humidity": 65,
+        "wind_speed": 15,
+        "condition": "Sunny",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 38,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 17,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 8,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 27,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 8,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 15,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 37,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 27,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 6,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 19,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 7,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 11,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 8,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 14,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 39,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 21,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 23,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 10,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 0,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 21,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 3,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 19,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 7,
+          "condition": "Cloudy"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 17,
+          "max_temp": 28,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 18,
+          "max_temp": 34,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 16,
+          "max_temp": 1,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 4,
+          "max_temp": 25,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 10,
+          "max_temp": 15,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 6,
+          "max_temp": 26,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 6,
+          "max_temp": 15,
+          "condition": "Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "city": "Tokyo",
+      "country": "DummyLand",
+      "lat": 17.3525,
+      "lon": 27.6373,
+      "current": {
+        "temperature": 22,
+        "feels_like": 10,
+        "humidity": 68,
+        "wind_speed": 18,
+        "condition": "Snow",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 20,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 38,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 23,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 9,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 26,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 16,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 22,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 6,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 38,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 23,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 34,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 21,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 33,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 17,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 9,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 39,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 26,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 34,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 9,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 32,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 7,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 23,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 10,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 23,
+          "condition": "Fog"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 17,
+          "max_temp": 37,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 3,
+          "max_temp": 31,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 12,
+          "max_temp": 13,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 3,
+          "max_temp": 22,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 14,
+          "max_temp": 16,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 7,
+          "max_temp": 25,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 5,
+          "max_temp": 8,
+          "condition": "Sunny"
+        }
+      ]
+    },
+    {
+      "city": "New York",
+      "country": "DummyLand",
+      "lat": 31.1751,
+      "lon": 34.9084,
+      "current": {
+        "temperature": 27,
+        "feels_like": 30,
+        "humidity": 47,
+        "wind_speed": 25,
+        "condition": "Fog",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 15,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 9,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 27,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 33,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 6,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 28,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 10,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 18,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 26,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 18,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 8,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 36,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 39,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 37,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 27,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 21,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 22,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 30,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 10,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 30,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 33,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 2,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 14,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 27,
+          "condition": "Partly Cloudy"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 13,
+          "max_temp": 22,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 16,
+          "max_temp": 2,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 13,
+          "max_temp": 30,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 7,
+          "max_temp": 23,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 17,
+          "max_temp": 31,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 15,
+          "max_temp": 23,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 7,
+          "max_temp": 24,
+          "condition": "Fog"
+        }
+      ]
+    },
+    {
+      "city": "Paris",
+      "country": "DummyLand",
+      "lat": 10.9351,
+      "lon": -35.1822,
+      "current": {
+        "temperature": 2,
+        "feels_like": 10,
+        "humidity": 67,
+        "wind_speed": 0,
+        "condition": "Thunderstorm",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 35,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 38,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 20,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 35,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 22,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 34,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 14,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 7,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 15,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 12,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 1,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 26,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 1,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 25,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 26,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 26,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 20,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 21,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 32,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 28,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 19,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 2,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 30,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 9,
+          "condition": "Cloudy"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 9,
+          "max_temp": 39,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 8,
+          "max_temp": 27,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 16,
+          "max_temp": 16,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 1,
+          "max_temp": 7,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 3,
+          "max_temp": 8,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 14,
+          "max_temp": 5,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 18,
+          "max_temp": 11,
+          "condition": "Thunderstorm"
+        }
+      ]
+    },
+    {
+      "city": "Berlin",
+      "country": "DummyLand",
+      "lat": -46.6226,
+      "lon": 143.2341,
+      "current": {
+        "temperature": 30,
+        "feels_like": 18,
+        "humidity": 54,
+        "wind_speed": 14,
+        "condition": "Rain",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 16,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 21,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 15,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 24,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 17,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 8,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 31,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 11,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 27,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 36,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 20,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 21,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 8,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 38,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 5,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 36,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 16,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 7,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 33,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 22,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 9,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 8,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 0,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 35,
+          "condition": "Sunny"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 12,
+          "max_temp": 24,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 0,
+          "max_temp": 39,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 10,
+          "max_temp": 20,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 14,
+          "max_temp": 4,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 3,
+          "max_temp": 32,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 15,
+          "max_temp": 9,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 11,
+          "max_temp": 17,
+          "condition": "Partly Cloudy"
+        }
+      ]
+    },
+    {
+      "city": "Sydney",
+      "country": "DummyLand",
+      "lat": 11.1282,
+      "lon": 45.307,
+      "current": {
+        "temperature": 5,
+        "feels_like": 19,
+        "humidity": 58,
+        "wind_speed": 27,
+        "condition": "Rain",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 21,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 15,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 22,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 12,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 18,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 39,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 19,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 11,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 8,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 22,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 20,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 21,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 29,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 29,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 13,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 0,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 27,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 35,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 12,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 35,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 19,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 28,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 19,
+          "condition": "Rain"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 18,
+          "max_temp": 32,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 17,
+          "max_temp": 39,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 10,
+          "max_temp": 39,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 4,
+          "max_temp": 5,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 14,
+          "max_temp": 21,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 4,
+          "max_temp": 26,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 7,
+          "max_temp": 26,
+          "condition": "Sunny"
+        }
+      ]
+    },
+    {
+      "city": "Moscow",
+      "country": "DummyLand",
+      "lat": -53.7407,
+      "lon": 141.0673,
+      "current": {
+        "temperature": 25,
+        "feels_like": 0,
+        "humidity": 58,
+        "wind_speed": 17,
+        "condition": "Partly Cloudy",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 26,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 39,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 31,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 19,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 38,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 0,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 21,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 35,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 30,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 38,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 6,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 1,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 39,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 33,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 6,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 11,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 5,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 18,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 0,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 15,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 35,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 14,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 0,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 18,
+          "condition": "Fog"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 7,
+          "max_temp": 18,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 19,
+          "max_temp": 32,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 10,
+          "max_temp": 34,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 16,
+          "max_temp": 15,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 6,
+          "max_temp": 3,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 7,
+          "max_temp": 2,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 13,
+          "max_temp": 39,
+          "condition": "Rain"
+        }
+      ]
+    },
+    {
+      "city": "Dubai",
+      "country": "DummyLand",
+      "lat": -33.3161,
+      "lon": -172.1833,
+      "current": {
+        "temperature": 12,
+        "feels_like": 23,
+        "humidity": 72,
+        "wind_speed": 10,
+        "condition": "Fog",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 13,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 7,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 34,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 10,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 32,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 36,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 0,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 38,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 37,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 2,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 2,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 28,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 15,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 23,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 38,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 5,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 34,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 7,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 31,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 4,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 0,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 34,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 31,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 21,
+          "condition": "Sunny"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 4,
+          "max_temp": 29,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 7,
+          "max_temp": 39,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 15,
+          "max_temp": 11,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 13,
+          "max_temp": 20,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 12,
+          "max_temp": 24,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 11,
+          "max_temp": 35,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 14,
+          "max_temp": 8,
+          "condition": "Sunny"
+        }
+      ]
+    },
+    {
+      "city": "Toronto",
+      "country": "DummyLand",
+      "lat": -11.4665,
+      "lon": 119.5678,
+      "current": {
+        "temperature": 34,
+        "feels_like": 8,
+        "humidity": 10,
+        "wind_speed": 28,
+        "condition": "Sunny",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 19,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 30,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 6,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 3,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 1,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 27,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 9,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 29,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 28,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 21,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 20,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 24,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 38,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 21,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 37,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 32,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 34,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 18,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 7,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 1,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 15,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 10,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 12,
+          "condition": "Fog"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 14,
+          "max_temp": 21,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 13,
+          "max_temp": 13,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 17,
+          "max_temp": 14,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 9,
+          "max_temp": 9,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 3,
+          "max_temp": 13,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 14,
+          "max_temp": 17,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 14,
+          "max_temp": 18,
+          "condition": "Cloudy"
+        }
+      ]
+    },
+    {
+      "city": "Rome",
+      "country": "DummyLand",
+      "lat": -54.4286,
+      "lon": 99.9673,
+      "current": {
+        "temperature": 12,
+        "feels_like": 9,
+        "humidity": 28,
+        "wind_speed": 18,
+        "condition": "Cloudy",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 39,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 38,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 6,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 29,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 3,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 39,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 22,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 15,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 9,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 16,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 7,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 29,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 11,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 30,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 1,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 14,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 8,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 8,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 33,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 25,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 15,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 8,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 22,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 2,
+          "condition": "Thunderstorm"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 2,
+          "max_temp": 10,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 3,
+          "max_temp": 25,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 12,
+          "max_temp": 9,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 13,
+          "max_temp": 19,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 13,
+          "max_temp": 28,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 13,
+          "max_temp": 19,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 12,
+          "max_temp": 38,
+          "condition": "Snow"
+        }
+      ]
+    },
+    {
+      "city": "Madrid",
+      "country": "DummyLand",
+      "lat": -39.7908,
+      "lon": 43.7404,
+      "current": {
+        "temperature": 25,
+        "feels_like": 25,
+        "humidity": 67,
+        "wind_speed": 27,
+        "condition": "Rain",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 29,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 5,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 18,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 23,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 23,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 28,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 11,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 15,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 37,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 36,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 9,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 8,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 27,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 19,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 38,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 24,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 39,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 17,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 18,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 11,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 37,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 4,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 15,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 7,
+          "condition": "Thunderstorm"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 6,
+          "max_temp": 11,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 2,
+          "max_temp": 13,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 12,
+          "max_temp": 14,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 16,
+          "max_temp": 8,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 0,
+          "max_temp": 5,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 19,
+          "max_temp": 18,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 7,
+          "max_temp": 12,
+          "condition": "Snow"
+        }
+      ]
+    },
+    {
+      "city": "Beijing",
+      "country": "DummyLand",
+      "lat": -11.3758,
+      "lon": 97.7895,
+      "current": {
+        "temperature": 21,
+        "feels_like": 1,
+        "humidity": 48,
+        "wind_speed": 10,
+        "condition": "Fog",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 22,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 34,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 26,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 29,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 34,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 21,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 14,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 4,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 0,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 27,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 22,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 19,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 25,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 8,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 1,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 36,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 6,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 38,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 19,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 33,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 34,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 36,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 37,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 22,
+          "condition": "Rain"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 9,
+          "max_temp": 32,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 3,
+          "max_temp": 27,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 16,
+          "max_temp": 36,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 2,
+          "max_temp": 32,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 8,
+          "max_temp": 10,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 7,
+          "max_temp": 39,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 2,
+          "max_temp": 8,
+          "condition": "Fog"
+        }
+      ]
+    },
+    {
+      "city": "Seoul",
+      "country": "DummyLand",
+      "lat": 50.4017,
+      "lon": 97.7692,
+      "current": {
+        "temperature": 33,
+        "feels_like": 20,
+        "humidity": 72,
+        "wind_speed": 22,
+        "condition": "Cloudy",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 14,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 29,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 6,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 38,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 24,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 3,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 32,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 2,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 24,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 5,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 35,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 10,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 13,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 17,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 27,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 10,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 20,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 25,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 18,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 5,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 33,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 4,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 5,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 14,
+          "condition": "Cloudy"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 9,
+          "max_temp": 24,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 12,
+          "max_temp": 1,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 13,
+          "max_temp": 1,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 6,
+          "max_temp": 2,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 0,
+          "max_temp": 28,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 2,
+          "max_temp": 15,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 5,
+          "max_temp": 38,
+          "condition": "Rain"
+        }
+      ]
+    },
+    {
+      "city": "Los Angeles",
+      "country": "DummyLand",
+      "lat": 46.9488,
+      "lon": 140.7532,
+      "current": {
+        "temperature": 22,
+        "feels_like": 10,
+        "humidity": 80,
+        "wind_speed": 14,
+        "condition": "Sunny",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 22,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 24,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 13,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 33,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 12,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 32,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 10,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 14,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 4,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 37,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 12,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 34,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 10,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 39,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 34,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 27,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 34,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 37,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 9,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 32,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 22,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 7,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 12,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 36,
+          "condition": "Fog"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 3,
+          "max_temp": 2,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 4,
+          "max_temp": 36,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 2,
+          "max_temp": 20,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 0,
+          "max_temp": 25,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 0,
+          "max_temp": 2,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 7,
+          "max_temp": 15,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 1,
+          "max_temp": 17,
+          "condition": "Fog"
+        }
+      ]
+    },
+    {
+      "city": "Chicago",
+      "country": "DummyLand",
+      "lat": 50.9568,
+      "lon": -67.0166,
+      "current": {
+        "temperature": 33,
+        "feels_like": 7,
+        "humidity": 70,
+        "wind_speed": 6,
+        "condition": "Rain",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 25,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 4,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 13,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 34,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 16,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 31,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 31,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 10,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 11,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 35,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 38,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 20,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 19,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 21,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 9,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 3,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 11,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 33,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 20,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 20,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 8,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 10,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 20,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 27,
+          "condition": "Fog"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 12,
+          "max_temp": 23,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 11,
+          "max_temp": 34,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 10,
+          "max_temp": 11,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 18,
+          "max_temp": 22,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 17,
+          "max_temp": 21,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 7,
+          "max_temp": 39,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 3,
+          "max_temp": 16,
+          "condition": "Thunderstorm"
+        }
+      ]
+    },
+    {
+      "city": "Mexico City",
+      "country": "DummyLand",
+      "lat": 0.4817,
+      "lon": -124.1398,
+      "current": {
+        "temperature": 3,
+        "feels_like": 37,
+        "humidity": 64,
+        "wind_speed": 1,
+        "condition": "Rain",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 31,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 36,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 26,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 1,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 32,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 32,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 34,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 12,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 20,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 37,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 37,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 36,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 28,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 9,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 10,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 27,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 28,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 16,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 22,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 1,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 37,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 26,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 10,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 15,
+          "condition": "Sunny"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 8,
+          "max_temp": 0,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 11,
+          "max_temp": 17,
+          "condition": "Snow"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 6,
+          "max_temp": 29,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 8,
+          "max_temp": 7,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 8,
+          "max_temp": 6,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 11,
+          "max_temp": 0,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 15,
+          "max_temp": 19,
+          "condition": "Cloudy"
+        }
+      ]
+    },
+    {
+      "city": "São Paulo",
+      "country": "DummyLand",
+      "lat": -69.9052,
+      "lon": -92.9841,
+      "current": {
+        "temperature": 2,
+        "feels_like": 30,
+        "humidity": 85,
+        "wind_speed": 26,
+        "condition": "Snow",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 29,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 4,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 39,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 21,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 0,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 11,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 11,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 0,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 38,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 20,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 3,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 24,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 36,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 31,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 26,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 34,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 38,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 5,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 17,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 39,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 18,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 26,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 15,
+          "condition": "Sunny"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 6,
+          "max_temp": 23,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 10,
+          "max_temp": 19,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 16,
+          "max_temp": 2,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 7,
+          "max_temp": 3,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 0,
+          "max_temp": 30,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 5,
+          "max_temp": 0,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 5,
+          "max_temp": 5,
+          "condition": "Rain"
+        }
+      ]
+    },
+    {
+      "city": "Istanbul",
+      "country": "DummyLand",
+      "lat": -70.2467,
+      "lon": -103.0747,
+      "current": {
+        "temperature": 14,
+        "feels_like": 28,
+        "humidity": 44,
+        "wind_speed": 9,
+        "condition": "Cloudy",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 31,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 28,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 6,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 36,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 19,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 24,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 21,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 37,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 28,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 13,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 8,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 22,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 3,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 0,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 38,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 19,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 14,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 32,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 30,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 14,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 28,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 3,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 11,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 23,
+          "condition": "Fog"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 3,
+          "max_temp": 17,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 3,
+          "max_temp": 17,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 5,
+          "max_temp": 34,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 2,
+          "max_temp": 12,
+          "condition": "Fog"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 19,
+          "max_temp": 13,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 6,
+          "max_temp": 32,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 3,
+          "max_temp": 17,
+          "condition": "Sunny"
+        }
+      ]
+    },
+    {
+      "city": "Mumbai",
+      "country": "DummyLand",
+      "lat": -15.4612,
+      "lon": -177.7252,
+      "current": {
+        "temperature": 1,
+        "feels_like": 32,
+        "humidity": 53,
+        "wind_speed": 3,
+        "condition": "Rain",
+        "icon": "https://dummyicons.com/weather/icon.png"
+      },
+      "hourly": [
+        {
+          "time": "2025-10-17T00:00:00",
+          "temp": 6,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T01:00:00",
+          "temp": 18,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "time": "2025-10-17T02:00:00",
+          "temp": 38,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T03:00:00",
+          "temp": 11,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T04:00:00",
+          "temp": 7,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T05:00:00",
+          "temp": 2,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T06:00:00",
+          "temp": 2,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T07:00:00",
+          "temp": 39,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T08:00:00",
+          "temp": 39,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T09:00:00",
+          "temp": 1,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T10:00:00",
+          "temp": 8,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T11:00:00",
+          "temp": 24,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T12:00:00",
+          "temp": 33,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T13:00:00",
+          "temp": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "time": "2025-10-17T14:00:00",
+          "temp": 33,
+          "condition": "Thunderstorm"
+        },
+        {
+          "time": "2025-10-17T15:00:00",
+          "temp": 12,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T16:00:00",
+          "temp": 8,
+          "condition": "Rain"
+        },
+        {
+          "time": "2025-10-17T17:00:00",
+          "temp": 9,
+          "condition": "Snow"
+        },
+        {
+          "time": "2025-10-17T18:00:00",
+          "temp": 14,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T19:00:00",
+          "temp": 9,
+          "condition": "Sunny"
+        },
+        {
+          "time": "2025-10-17T20:00:00",
+          "temp": 32,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T21:00:00",
+          "temp": 12,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T22:00:00",
+          "temp": 30,
+          "condition": "Fog"
+        },
+        {
+          "time": "2025-10-17T23:00:00",
+          "temp": 14,
+          "condition": "Thunderstorm"
+        }
+      ],
+      "forecast": [
+        {
+          "date": "2025-10-18",
+          "min_temp": 13,
+          "max_temp": 0,
+          "condition": "Sunny"
+        },
+        {
+          "date": "2025-10-19",
+          "min_temp": 5,
+          "max_temp": 6,
+          "condition": "Partly Cloudy"
+        },
+        {
+          "date": "2025-10-20",
+          "min_temp": 6,
+          "max_temp": 19,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-21",
+          "min_temp": 17,
+          "max_temp": 7,
+          "condition": "Rain"
+        },
+        {
+          "date": "2025-10-22",
+          "min_temp": 18,
+          "max_temp": 33,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-23",
+          "min_temp": 0,
+          "max_temp": 21,
+          "condition": "Thunderstorm"
+        },
+        {
+          "date": "2025-10-24",
+          "min_temp": 8,
+          "max_temp": 14,
+          "condition": "Rain"
+        }
+      ]
+    }
+  ]
+}
